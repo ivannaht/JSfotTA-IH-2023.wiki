@@ -1,3 +1,4 @@
+# Practical task
 1 . There is the following code:
 
 let x = 1;
